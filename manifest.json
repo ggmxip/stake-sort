@@ -1,0 +1,107 @@
+{
+  "manifest_version": 3,
+  "name": "Stake Casino Blocker",
+  "version": "1.0.0",
+  "description": "Blocks casino sections of Stake while preserving sportsbook functionality",
+  "host_permissions": [
+    "*://*.stake.com/*",
+    "*://*.stake.us/*",
+    "*://*.stake.bet/*",
+    "*://*.stake.mba/*",
+    "*://*.stake.games/*",
+    "*://*.stake.pet/*",
+    "*://*.stake.krd/*",
+    "*://*.stake.ceo/*",
+    "*://*.stake.bz/*",
+    "*://*.staketr.com/*",
+    "*://*.stake.jp/*",
+    "*://*.stake.ac/*",
+    "*://*.stake1017.com/*",
+    "*://*.stake1021.com/*",
+    "*://*.stake1022.com/*",
+    "*://*.stake1038.com/*",
+    "*://*.stake1039.com/*",
+    "*://*.stake1069.com/*",
+    "*://*.stake1070.com/*",
+    "*://*.stake1073.com/*",
+    "*://*.stake3017.com/*",
+    "*://*.stake3018.com/*",
+    "*://*.stake3039.com/*",
+    "*://*.stake3097.com/*"
+  ],
+  "permissions": [
+    "tabs",
+    "webNavigation",
+    "storage",
+    "declarativeNetRequest"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.stake.com/*",
+        "*://*.stake.us/*",
+        "*://*.stake.bet/*",
+        "*://*.stake.mba/*",
+        "*://*.stake.games/*",
+        "*://*.stake.pet/*",
+        "*://*.stake.krd/*",
+        "*://*.stake.ceo/*",
+        "*://*.stake.bz/*",
+        "*://*.staketr.com/*",
+        "*://*.stake.jp/*",
+        "*://*.stake.ac/*",
+        "*://*.stake1017.com/*",
+        "*://*.stake1021.com/*",
+        "*://*.stake1022.com/*",
+        "*://*.stake1038.com/*",
+        "*://*.stake1039.com/*",
+        "*://*.stake1069.com/*",
+        "*://*.stake1070.com/*",
+        "*://*.stake1073.com/*",
+        "*://*.stake3017.com/*",
+        "*://*.stake3018.com/*",
+        "*://*.stake3039.com/*",
+        "*://*.stake3097.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["styles.css"],
+      "matches": [
+        "*://*.stake.com/*",
+        "*://*.stake.us/*",
+        "*://*.stake.bet/*",
+        "*://*.stake.mba/*",
+        "*://*.stake.games/*",
+        "*://*.stake.pet/*",
+        "*://*.stake.krd/*",
+        "*://*.stake.ceo/*",
+        "*://*.stake.bz/*",
+        "*://*.staketr.com/*",
+        "*://*.stake.jp/*",
+        "*://*.stake.ac/*",
+        "*://*.stake1017.com/*",
+        "*://*.stake1021.com/*",
+        "*://*.stake1022.com/*",
+        "*://*.stake1038.com/*",
+        "*://*.stake1039.com/*",
+        "*://*.stake1069.com/*",
+        "*://*.stake1070.com/*",
+        "*://*.stake1073.com/*",
+        "*://*.stake3017.com/*",
+        "*://*.stake3018.com/*",
+        "*://*.stake3039.com/*",
+        "*://*.stake3097.com/*"
+      ]
+    }
+  ]
+}

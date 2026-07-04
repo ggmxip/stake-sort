@@ -1,0 +1,42 @@
+/* Hide casino nav links - these must be last in the file to avoid override */
+a[href*="/casino"],
+a[href*="/games/"],
+a[href*="/originals/"],
+a[href*="/slots/"],
+a[href*="/limbo/"],
+a[href*="/mines/"],
+a[href*="/casino/home"] {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+[aria-label*="Casino" i],
+[aria-label*="Slots" i],
+[aria-label*="Limbo" i],
+[aria-label*="Mines" i],
+[aria-label*="Roulette" i],
+[aria-label*="Live Casino" i] {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+[data-cy*="casino" i],
+[data-cy*="slots" i],
+[data-cy*="limbo" i],
+[data-cy*="games" i],
+[data-testid*="casino" i],
+[data-testid*="slots" i] {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+[class*="casino" i],
+[class*="slots" i],
+[class*="limbo" i],
+[class*="mines" i],
+[class*="originals" i] {
+  display: none !important;
+  visibility: hidden !important;
+}
