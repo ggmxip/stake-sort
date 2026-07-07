@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Stake Casino Blocker</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #0d0d0d;
+      color: #e0e0e0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+    }
+    .container {
+      max-width: 720px;
+      padding: 48px 24px;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      color: #888;
+      font-size: 14px;
+      margin-bottom: 40px;
+    }
+    h2 {
+      font-size: 18px;
+      font-weight: 600;
+      color: #ffffff;
+      margin-top: 32px;
+      margin-bottom: 8px;
+    }
+    p {
+      line-height: 1.7;
+      color: #b0b0b0;
+      margin: 0 0 16px 0;
+    }
+    ul {
+      color: #b0b0b0;
+      line-height: 1.7;
+      padding-left: 20px;
+      margin: 0 0 16px 0;
+    }
+    li {
+      margin-bottom: 4px;
+    }
+    .card {
+      background: #1a1a1a;
+      border: 1px solid #2a2a2a;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 24px 0;
+    }
+    .card strong {
+      color: #ffffff;
+    }
+    .footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid #2a2a2a;
+      font-size: 13px;
+      color: #666;
+    }
+    a {
+      color: #5b9aff;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">Stake Casino Blocker &mdash; Last updated: July 2026</p>
+
+    <p>Stake Casino Blocker respects your privacy. This extension <strong>does not collect, store, transmit, or share any personal data</strong>.</p>
+
+    <h2>Data Collection</h2>
+    <p>This extension collects absolutely no data:</p>
+    <ul>
+      <li>No personal information (name, email, IP address, etc.)</li>
+      <li>No browsing history or tab contents</li>
+      <li>No analytics, telemetry, or crash reports</li>
+      <li>No cookies or local storage of user data</li>
+      <li>No communication with any external servers</li>
+    </ul>
+
+    <h2>How It Works</h2>
+    <p>All functionality runs entirely within your browser on your local machine:</p>
+    <ul>
+      <li><strong>Content script</strong> inspects the current page's DOM and URL on Stake domains to identify and block casino-related elements</li>
+      <li><strong>DeclarativeNetRequest</strong> rules (handled natively by Chrome) redirect casino URL patterns to the sportsbook section before any network request completes</li>
+      <li><strong>Service worker</strong> manages the redirect rules and responds to navigation events</li>
+    </ul>
+
+    <div class="card">
+      <strong>No data ever leaves your browser.</strong>
+      <p style="margin: 8px 0 0 0; font-size: 14px;">The extension has no network permissions to send data anywhere. The only network action is Chrome's built-in URL redirect, which is performed entirely by the browser's own API.</p>
+    </div>
+
+    <h2>Permissions</h2>
+    <p>The permissions requested are used solely for their intended blocking functionality:</p>
+    <ul>
+      <li><strong>tabs</strong> &amp; <strong>webNavigation</strong> &mdash; to detect and redirect casino URL navigations</li>
+      <li><strong>declarativeNetRequest</strong> &mdash; to register browser-native redirect rules for casino paths</li>
+      <li><strong>storage</strong> &mdash; reserved for future optional features (not currently used)</li>
+      <li><strong>Host permissions</strong> &mdash; required to operate on all 24 Stake mirror domains that users may visit</li>
+    </ul>
+
+    <h2>Third Parties</h2>
+    <p>This extension does not use any third-party services, SDKs, libraries, analytics, or tracking scripts. It contains no external dependencies that communicate over the network.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes in the future, the updated date at the top of this page will be revised. Since no data is collected, no notifications are necessary.</p>
+
+    <h2>Contact</h2>
+    <p>If you have any questions, open an issue on the <a href="https://github.com/ggmxip/stake-sort" target="_blank">GitHub repository</a>.</p>
+
+    <div class="footer">
+      Stake Casino Blocker &mdash; MIT License
+    </div>
+  </div>
+</body>
+</html>
